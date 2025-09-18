@@ -1,0 +1,49 @@
+#include<stdio.h>
+
+int main() {
+
+int choice,spec;
+printf("Choose : 1 for Engineering, 2 for Medicine: ");
+scanf("%d",&choice);
+switch(choice){
+	case 1:
+		printf("Choose an specialization: 1 for mechanical, 2 for software: ");
+		scanf("%d",&spec);
+		switch(spec){
+			case 1:
+			printf("You chose Mechanical engineer");
+			break;
+			case 2:
+			printf("You chose Software engineer");
+			break;
+			default:
+			printf("Invalid field");
+			break;
+		}
+
+	break;
+	
+	case 2:
+		printf("Choose : 1 for BDS, 2 for MBBS: ");
+		scanf("%d",&spec);
+		switch(spec){
+			case 1:
+			printf("You chose BDS");
+			break;
+			case 2:
+			printf("You chose MBBS");
+			break;
+			default:
+			printf("Invalid field");
+			break;
+		}
+	break;
+	
+	default:
+		printf("Invalid field");
+	break;
+
+    }
+
+	return 0;
+}
